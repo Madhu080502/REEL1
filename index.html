@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gitmerge.us — 2027 Love Loop Reel</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Minimal Top Bar: Only Upload & Clear -->
+  <header class="controls" aria-label="Reel Controls">
+    <label class="upload-btn" for="photoInput">Upload Photos</label>
+    <input id="photoInput" type="file" accept="image/*" multiple />
+    <button class="clear-btn" id="clearBtn" type="button">Clear</button>
+    <span class="brand-tag">gitmerge.us</span>
+  </header>
+
+  <!-- Sparkles & Orbital Trail Canvas -->
+  <canvas id="sparklesCanvas" aria-hidden="true"></canvas>
+
+  <!-- 9:16 Reel Stage -->
+  <main class="stage" id="dropStage">
+    <!-- Top Editorial Quotes -->
+    <section class="copy-top" aria-hidden="true">
+      <p class="line-mono">Love is the ultimate algorithm.</p>
+      <p class="line-right">Happy New Year 2027 Forever<br />with You</p>
+      <p class="line-import"><span>import</span> { love } <span>from</span> "us";</p>
+    </section>
+
+    <!-- Centerpiece Heart + Sparkle Halo -->
+    <div class="heart-zone" aria-hidden="true">
+      <div class="halo-ring"></div>
+      <div class="heart-orb">♥</div>
+      <span class="script-label script-always">Always</span>
+      <span class="script-label script-you">You &amp; Me</span>
+    </div>
+
+    <!-- Layered Rotating Cards -->
+    <div class="deck" id="deck">
+      <div class="ghost-card ghost-back">
+        <canvas id="ghostBackCanvas" width="720" height="900"></canvas>
+      </div>
+      <div class="ghost-card ghost-mid">
+        <canvas id="ghostMidCanvas" width="720" height="900"></canvas>
+      </div>
+
+      <div class="card-frame" id="cardFrame">
+        <canvas id="asciiCanvas" width="840" height="1060"></canvas>
+        <!-- <div class="ribbon-badge">BLINK &amp; FLIP</div> -->
+        <div class="blink-overlay" id="blinkOverlay"></div>
+      </div>
+
+      <span class="script-label script-year">2027</span>
+      <span class="script-label script-infinite">Infinite Love</span>
+      <div class="drop-hint" id="dropHint">Drop photos here or tap Upload Photos</div>
+    </div>
+
+    <!-- Bottom Editorial Quotes -->
+    <section class="copy-bottom" aria-hidden="true">
+      <p class="line-left">Through every loop,<br />it’s always you.</p>
+      <p class="line-end">New Year, Endless Memories</p>
+      <p class="line-commit">git commit -m "forever together"</p>
+    </section>
+  </main>
+
+  <script src="assets/js/sparkles.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
